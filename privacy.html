@@ -40,7 +40,7 @@
   <div class="draft">本文由 <code>docs/21-隐私政策.md</code> 自动生成（2026-12-19）。标记为
     <b>【待主体信息】/【待发布】</b> 的内容需开发者补齐后才算定稿。</div>
   <article class="card">
-<h1>隐私政策</h1>
+<p>﻿# 隐私政策</p>
 <blockquote><strong>文档状态：定稿 · 本文版本 v1.0 · 生效日期 2026-12-16</strong><br>本稿由代码与清单反向核对写成：技术事实已按代码与 APK 实测填好，处理者与联系方式已填。<br>本文与推广版 / 主线两种安装包的差异见文末第 13 节对照表。<br><strong>最后对齐日期 2026-12-17</strong>：依据 2026-12-17 出包结果——<strong>对外分发</strong>的是 release 签名包 <code>上线与分发\01-签名\out\StudyGate-0.4.0-release.apk</code>（versionCode <strong>32</strong>，385,704 字节，sha256 <code>81f53e3a0083686ae1d5c449ae32c975b6a3e15b28e8f057bf4a6c94c3ffabcd</code>，证书 <code>CN=StudyGate</code> / SHA-256 <code>682483c9…0ca975</code>）；内部基线为推广版 v36 与主线 v34（均为 debug 签名、不对外）。对应只读核对报告：<code>A-后台保活\records\audit-20261215\permission-dataflow-review.md</code>。<br>核对基线：<code>.build\promo-repo\</code>（推广版 v36 与 release v32 出包源）、<code>.build\merged-040\</code>（主线 v34 出包源）、<code>A-后台保活\tools\build_promo.py</code>、<code>A-后台保活\上线与分发\01-签名\studygate-release.jks</code>（对外签名证书）。</blockquote>
 <hr>
 <h2>1. 我们是谁、这份政策管什么</h2>
@@ -54,7 +54,7 @@
 </tbody></table>
 <ul><li>三包<strong>共用同一份源码</strong>，差异只在 <code>A-后台保活\tools\build_promo.py</code> 里的 <code>PROMO_EDITS</code> / <code>DROP_PERMISSIONS</code> / <code>DROP_FEATURES</code>。</li><li><strong>签名与分发现状</strong>：对外分发的 <code>StudyGate-0.4.0-release.apk</code>（versionCode <strong>32</strong>）用团队自己的 <strong>release 证书</strong>签名（<code>CN=StudyGate</code>，SHA-256 <code>682483c9…0ca975</code>，RSA 4096）；<code>artifacts\</code> 里的主线 v34 与推广版 v36 仍是 <strong>Android Debug 签名</strong>，仅供内部测试、不对外分发。<strong>换签名后，装过 debug 包的设备必须先卸载才能安装对外版。</strong></li><li>版本号落实：<strong>对外 release 包</strong> versionCode <strong>32</strong> / versionName 0.4.0 / 385,704 字节 / sha256 <code>81f53e3a0083686ae1d5c449ae32c975b6a3e15b28e8f057bf4a6c94c3ffabcd</code>；内部基线 <strong>主线</strong> versionCode <strong>34</strong> / 381,608 字节 / sha256 <code>377ce5a9796d96c21f218a5a30f4d6aba40af71dc7ace553413034c70a6491d4</code>（<code>artifacts\build-info.json</code>）、<strong>推广版</strong> versionCode <strong>36</strong> / 381,608 字节 / sha256 <code>5468ebda915b82fce697826d3817f688e276d921a15a819e8c323bd093dbce2f</code>（<code>artifacts\promo-build-info.json</code>）。</li><li>【已核实 · 2026-12-16】对外分发的 release 包（versionCode <strong>32</strong>，<code>上线与分发\01-签名\out\StudyGate-0.4.0-release.apk</code>）已用 <code>aapt2 dump badging</code> 实测：<strong>权限恰为 6 个</strong>（<code>SYSTEM_ALERT_WINDOW</code>、<code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_SPECIAL_USE</code>、<code>POST_NOTIFICATIONS</code>、<code>RECEIVE_BOOT_COMPLETED</code>、<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>），<strong>不含 <code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>BLUETOOTH</code>\</strong>*；minSdk 26 / targetSdk 34；application-label「学一会儿」。主线包（12 权限）未对外分发，其权限数仍以后续实测为准。</li><li>两个包的出包源码<strong>都已打入学习安全补丁</strong> <code>patches\learning-safety-after-v16.patch</code>（由 <code>tools\apply_learning_safety.py</code> 应用）：dex 里能搜到补丁文案「未能确认保存，请检查存储空间并重试。」（另有「未能确认保存，请检查存储空间、重复题目和当前答题状态。」一处）。该补丁不改清单、不加权限、不加日志、不新增文件。<strong>更早的 v17/v18/v19 包与 <code>records\promo-phone-20261215-193200\</code> 的真机记录不含此补丁，不能当作 v34/v36 的行为证据。</strong></li></ul>
 <h2>2. 生效与更新方式</h2>
-<ol><li>本政策自2026-12-16起生效。</li><li>应用<strong>不含联网权限的推广版</strong>，不会在应用内推送政策更新；政策更新后：新版本随应用商店的更新说明一并告知，旧版本继续按更新前的政策执行。</li><li>主线包若开启「家长端联动（双机）」，也<strong>只做局域网 / 蓝牙通道的指令传输</strong>，不连接任何服务器，因此不存在&quot;服务器端通知&quot;这一变更渠道。</li><li>政策有实质变化时，我们会把变更写进第 12 节的「修订记录」表，并更新本文版本号。</li><li>政策链接（供应用商店 / 分发页填写）：<code>04-分发页/privacy.html</code> 部署后的公开 URL【待发布】。</li></ol>
+<ol><li>本政策自2026-12-16起生效。</li><li>应用<strong>不含联网权限的推广版</strong>，不会在应用内推送政策更新；政策更新后：新版本随应用商店的更新说明一并告知，旧版本继续按更新前的政策执行。</li><li>主线包若开启「家长端联动（双机）」，也<strong>只做局域网 / 蓝牙通道的指令传输</strong>，不连接任何服务器，因此不存在&quot;服务器端通知&quot;这一变更渠道。</li><li>政策有实质变化时，我们会把变更写进第 12 节的「修订记录」表，并更新本文版本号。</li><li>政策链接（供应用商店 / 分发页填写）：https://as1145114.github.io/studygate/privacy.html 。</li></ol>
 <hr>
 <h2>3. 我们不收集什么</h2>
 <p>以下每一条都能在代码里找到依据，不是口头承诺：</p>
@@ -148,7 +148,7 @@
 <p><strong>联系方式</strong>：</p>
 <ul><li>处理者名称：mapoi2h</li><li>邮箱：2638344030@qq.com</li><li>地址：以邮箱联系为主</li><li>响应时限：15 个工作日</li></ul>
 <h2>12. 变更与通知方式</h2>
-<ul><li>本文每次修订都会更新开头的&quot;本文版本&quot;与&quot;拟生效日期&quot;，并在&quot;修订记录&quot;追加一行。</li><li><strong>推广版无联网权限</strong>，因此不会在应用内弹更新提示；重要变化通过应用商店的版本更新说明或分发页【待发布：部署后回填隐私政策页地址】告知。</li></ul>
+<ul><li>本文每次修订都会更新开头的&quot;本文版本&quot;与&quot;拟生效日期&quot;，并在&quot;修订记录&quot;追加一行。</li><li><strong>推广版无联网权限</strong>，因此不会在应用内弹更新提示；重要变化通过应用商店的版本更新说明或分发页 https://as1145114.github.io/studygate/ 告知。</li></ul>
 <p>| 2026-12-16 | v0.1 | 初稿：按代码与清单反向核对写成；技术类待填已按 release v32（推广版 6 权限，aapt2 实测）填好；主体信息与公开链接待补 |</p>
 <hr>
 <h2>13. 附：推广版 v36 与主线 v34 对照表</h2>
