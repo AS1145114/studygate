@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 学一会儿</title>
+<style>
+  :root { --ink:#17342b; --muted:#5f6f68; --green:#1b7f4b; --bg:#f5f7f4; --card:#fff; --line:#e3e9e5; }
+  * { box-sizing:border-box; -webkit-text-size-adjust:100%; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:15.5px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:22px 18px 56px; }
+  .top { display:flex; align-items:center; gap:10px; margin-bottom:14px; }
+  .top a { color:var(--green); text-decoration:none; font-weight:700; }
+  .card { background:var(--card); border-radius:18px; padding:20px 18px; }
+  h1 { font-size:24px; margin:0 0 10px; }
+  h2 { font-size:19px; margin:26px 0 10px; padding-top:6px; }
+  h3 { font-size:16.5px; margin:20px 0 8px; color:#24493c; }
+  p { margin:10px 0; }
+  ul, ol { padding-left:1.35em; margin:10px 0; }
+  li { margin:4px 0; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px;
+          background:#eef3ef; padding:1px 5px; border-radius:5px; word-break:break-word; }
+  pre { background:#eef3ef; padding:12px; border-radius:10px; overflow:auto; }
+  pre code { background:none; padding:0; }
+  blockquote { margin:12px 0; padding:10px 14px; background:#f2f7f3; border-left:4px solid var(--green);
+                border-radius:8px; color:#33544a; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; display:block; overflow-x:auto; }
+  th, td { border:1px solid var(--line); padding:7px 9px; text-align:left; font-size:14px; vertical-align:top; }
+  th { background:#f2f7f3; white-space:nowrap; }
+  hr { border:none; border-top:1px solid var(--line); margin:22px 0; }
+  a { color:var(--green); }
+  .draft { background:#fff8e6; border-radius:12px; padding:10px 14px; font-size:13.5px; margin-bottom:14px; }
+  footer { color:var(--muted); font-size:12.5px; text-align:center; margin-top:26px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="top"><a href="index.html">← 返回下载页</a></div>
+  <div class="draft">本文由 <code>docs/21-隐私政策.md</code> 自动生成（2026-12-19）。标记为
+    <b>【待主体信息】/【待发布】</b> 的内容需开发者补齐后才算定稿。</div>
+  <article class="card">
+<h1>隐私政策</h1>
+<blockquote><strong>文档状态：定稿 · 本文版本 v1.0 · 生效日期 2026-12-16</strong><br>本稿由代码与清单反向核对写成：技术事实已按代码与 APK 实测填好，处理者与联系方式已填。<br>本文与推广版 / 主线两种安装包的差异见文末第 13 节对照表。<br><strong>最后对齐日期 2026-12-17</strong>：依据 2026-12-17 出包结果——<strong>对外分发</strong>的是 release 签名包 <code>上线与分发\01-签名\out\StudyGate-0.4.0-release.apk</code>（versionCode <strong>32</strong>，385,704 字节，sha256 <code>81f53e3a0083686ae1d5c449ae32c975b6a3e15b28e8f057bf4a6c94c3ffabcd</code>，证书 <code>CN=StudyGate</code> / SHA-256 <code>682483c9…0ca975</code>）；内部基线为推广版 v36 与主线 v34（均为 debug 签名、不对外）。对应只读核对报告：<code>A-后台保活\records\audit-20261215\permission-dataflow-review.md</code>。<br>核对基线：<code>.build\promo-repo\</code>（推广版 v36 与 release v32 出包源）、<code>.build\merged-040\</code>（主线 v34 出包源）、<code>A-后台保活\tools\build_promo.py</code>、<code>A-后台保活\上线与分发\01-签名\studygate-release.jks</code>（对外签名证书）。</blockquote>
+<hr>
+<h2>1. 我们是谁、这份政策管什么</h2>
+<p>「学一会儿」（应用名：学一会儿；内部代号 StudyGate；Android 包名 <code>cn.local.studygate</code>）是一款<strong>完全在手机本地运行</strong>的自律 / 学习守护应用：家长在孩子使用的这部手机上设一个家长密码，设好&quot;每累计使用多久弹一次题&quot;，到点把答题页弹到最上层，答完一轮才恢复使用时间。</p>
+<ul><li>本应用的<strong>个人信息处理者</strong>：mapoi2h</li><li>统一社会信用代码 / 备案信息：不适用（本应用完全离线、单机运行，未办理 ICP/APP 备案、未在应用商店上架）</li><li>联系邮箱：2638344030@qq.com</li><li>通信地址：以邮箱联系为主</li><li>儿童个人信息保护负责人及联系方式：由开发者本人担任，联系邮箱同上</li></ul>
+<p><strong>适用范围</strong>：本文适用于 <code>cn.local.studygate</code> 的两种安装包——</p>
+<table><thead><tr><th>包</th><th>版本现状</th><th>权限数</th><th>说明</th></tr></thead><tbody>
+<tr><td><strong>对外分发版</strong>（release）</td><td>versionCode <strong>32</strong>（<code>上线与分发\01-签名\out\StudyGate-0.4.0-release.apk</code>，385,704 字节，sha256 <code>81f53e3a…ffabcd</code>）</td><td><strong>6 个</strong>（<code>aapt2 dump badging</code> 实测）</td><td>源 = 推广版；签名证书 <code>CN=StudyGate</code>（SHA-256 <code>682483c9…0ca975</code>）。<strong>这是目前唯一对外分发的包</strong>；VirusTotal 0/63（2026-12-16）</td></tr>
+<tr><td><strong>推广版</strong>（promo，内部）</td><td>versionCode <strong>36</strong>（<code>artifacts\StudyGate-0.4.0-promo-debug.apk</code>，debug 签名）</td><td><strong>6 个</strong></td><td>下放了「家长端联动（双机）」与「家长录题」两项功能，并删掉 INTERNET / ACCESS_NETWORK_STATE / BLUETOOTH* 权限</td></tr>
+<tr><td><strong>主线</strong>（全功能，内部）</td><td>versionCode <strong>34</strong>（<code>artifacts\StudyGate-0.4.0-keepalive-v34-debug.apk</code>，debug 签名）</td><td>12 个</td><td>含双机联动（局域网 + 蓝牙）与家长录题；<strong>不对外分发</strong></td></tr>
+</tbody></table>
+<ul><li>三包<strong>共用同一份源码</strong>，差异只在 <code>A-后台保活\tools\build_promo.py</code> 里的 <code>PROMO_EDITS</code> / <code>DROP_PERMISSIONS</code> / <code>DROP_FEATURES</code>。</li><li><strong>签名与分发现状</strong>：对外分发的 <code>StudyGate-0.4.0-release.apk</code>（versionCode <strong>32</strong>）用团队自己的 <strong>release 证书</strong>签名（<code>CN=StudyGate</code>，SHA-256 <code>682483c9…0ca975</code>，RSA 4096）；<code>artifacts\</code> 里的主线 v34 与推广版 v36 仍是 <strong>Android Debug 签名</strong>，仅供内部测试、不对外分发。<strong>换签名后，装过 debug 包的设备必须先卸载才能安装对外版。</strong></li><li>版本号落实：<strong>对外 release 包</strong> versionCode <strong>32</strong> / versionName 0.4.0 / 385,704 字节 / sha256 <code>81f53e3a0083686ae1d5c449ae32c975b6a3e15b28e8f057bf4a6c94c3ffabcd</code>；内部基线 <strong>主线</strong> versionCode <strong>34</strong> / 381,608 字节 / sha256 <code>377ce5a9796d96c21f218a5a30f4d6aba40af71dc7ace553413034c70a6491d4</code>（<code>artifacts\build-info.json</code>）、<strong>推广版</strong> versionCode <strong>36</strong> / 381,608 字节 / sha256 <code>5468ebda915b82fce697826d3817f688e276d921a15a819e8c323bd093dbce2f</code>（<code>artifacts\promo-build-info.json</code>）。</li><li>【已核实 · 2026-12-16】对外分发的 release 包（versionCode <strong>32</strong>，<code>上线与分发\01-签名\out\StudyGate-0.4.0-release.apk</code>）已用 <code>aapt2 dump badging</code> 实测：<strong>权限恰为 6 个</strong>（<code>SYSTEM_ALERT_WINDOW</code>、<code>FOREGROUND_SERVICE</code>、<code>FOREGROUND_SERVICE_SPECIAL_USE</code>、<code>POST_NOTIFICATIONS</code>、<code>RECEIVE_BOOT_COMPLETED</code>、<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>），<strong>不含 <code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code> / <code>BLUETOOTH</code>\</strong>*；minSdk 26 / targetSdk 34；application-label「学一会儿」。主线包（12 权限）未对外分发，其权限数仍以后续实测为准。</li><li>两个包的出包源码<strong>都已打入学习安全补丁</strong> <code>patches\learning-safety-after-v16.patch</code>（由 <code>tools\apply_learning_safety.py</code> 应用）：dex 里能搜到补丁文案「未能确认保存，请检查存储空间并重试。」（另有「未能确认保存，请检查存储空间、重复题目和当前答题状态。」一处）。该补丁不改清单、不加权限、不加日志、不新增文件。<strong>更早的 v17/v18/v19 包与 <code>records\promo-phone-20261215-193200\</code> 的真机记录不含此补丁，不能当作 v34/v36 的行为证据。</strong></li></ul>
+<h2>2. 生效与更新方式</h2>
+<ol><li>本政策自2026-12-16起生效。</li><li>应用<strong>不含联网权限的推广版</strong>，不会在应用内推送政策更新；政策更新后：新版本随应用商店的更新说明一并告知，旧版本继续按更新前的政策执行。</li><li>主线包若开启「家长端联动（双机）」，也<strong>只做局域网 / 蓝牙通道的指令传输</strong>，不连接任何服务器，因此不存在&quot;服务器端通知&quot;这一变更渠道。</li><li>政策有实质变化时，我们会把变更写进第 12 节的「修订记录」表，并更新本文版本号。</li><li>政策链接（供应用商店 / 分发页填写）：<code>04-分发页/privacy.html</code> 部署后的公开 URL【待发布】。</li></ol>
+<hr>
+<h2>3. 我们不收集什么</h2>
+<p>以下每一条都能在代码里找到依据，不是口头承诺：</p>
+<ul><li><strong>没有账号、没有注册、没有登录</strong>。全应用没有任何账号体系或后端接口；家长身份用本机设置的 6 位家长密码确认（<code>guard\GuardCoordinator.java</code> 的 <code>authenticate()</code>）。</li><li><strong>没有云端、没有服务器</strong>。源码中不存在任何 HTTP 客户端、网络请求或上传调用（清单核对见 <code>docs\16-权限与数据流清单.md</code> 第 5 节扫描结果；<code>GuardLinkServer.java</code> 只监听局域网，<code>GuardBleServer.java</code> 只做蓝牙 GATT 外设）。</li><li><strong>没有广告 SDK、没有统计分析 SDK、没有第三方 SDK</strong>。<code>app\build.gradle</code> 无第三方依赖，源码只有 <code>android.*</code>、<code>java.*</code>、<code>org.json</code> 与 <code>cn.local.studygate.*</code> 的 import（可复核范围：<code>.build\merged-040\app\src\main\java</code> 全部 <strong>41</strong> 个 <code>.java</code> 源文件；扫描口径与未扫描项见 <code>docs\16-权限与数据流清单.md</code> 与核对报告）。</li><li><strong>不收集设备标识</strong>。没有 IMEI / MAC / Android ID / OAID 的读取代码；蓝牙广播的设备名被显式关掉（<code>GuardBleServer.java</code> 的 <code>setIncludeDeviceName(false)</code>）。</li><li><strong>不收集位置、通讯录、短信、通话记录、相册、麦克风、摄像头、已安装应用列表</strong>。这些权限一个都没有申请（见第 4 节与 <code>docs\22-权限用途说明.md</code>）。</li><li><strong>不接入系统备份</strong>。清单里 <code>android:allowBackup=&quot;false&quot;</code>，本机数据不会随系统备份上云。</li></ul>
+<h2>4. 我们收集 / 保存在本机的信息</h2>
+<p>本应用保存的<strong>全部</strong>信息都在手机本机的应用私有目录里，只有两个 SharedPreferences 文件（<code>Context.MODE_PRIVATE</code>）：<code>local_guard</code>（学习与家长设置）和 <code>local_guard_keepalive</code>（保活记录，键名前缀 <code>ka_</code>）。</p>
+<table><thead><tr><th>保存的内容</th><th>具体字段 / 键</th><th>来源文件</th><th>是否敏感</th></tr></thead><tbody>
+<tr><td>学习进度与排期</td><td>剩余时间、当前轮次 / 第几题、学科轮换游标、待复习列表、<code>state</code> JSON</td><td><code>learning\LearningStore.java</code></td><td>一般</td></tr>
+<tr><td>错题与掌握度</td><td>错题快照 <code>snapshots</code>（<strong>题目完整快照：题干 / 选项 / 答案 / 解析</strong>）、作答记录、错误次数 <code>wrongCounts</code>、知识点掌握度 <code>mastery</code>、最近答题 <code>history</code>（最多 30 条）、<code>recent</code>（最多 10 条）</td><td><code>learning\LearningStore.java</code></td><td><strong>敏感（含题目快照与作答记录）</strong></td></tr>
+<tr><td>每日统计</td><td><code>dailyAnswers</code> / <code>dailyCorrect</code> / <code>todayAnswers</code> / <code>dailyGoal</code>、<code>rounds</code> / <code>answers</code> / <code>correct</code></td><td><code>learning\LearningStore.java</code></td><td>一般</td></tr>
+<tr><td>家长设置</td><td>年级 <code>grade</code>、册次 <code>semester</code>、弹出间隔 <code>interval</code>、学科 <code>subjects</code>、每轮题数 <code>base</code>、答错补题 <code>addWrong</code>、守护开关 <code>enabled</code></td><td><code>LearningStore.java</code>、<code>guard\GuardPreferences.java</code></td><td>一般</td></tr>
+<tr><td><strong>家长密码</strong></td><td><code>pinSalt</code>（16 字节随机盐，Base64）、<code>pinHash</code>（<strong>PBKDF2WithHmacSHA256，12 万次迭代，256 位</strong>的 Base64 结果）、<code>pinFails</code>、<code>pinBlockedUntil</code></td><td><code>guard\PinStore.java</code></td><td>敏感</td></tr>
+<tr><td>自定义题目</td><td><code>customBank</code>（<strong>家长自己录 / 导入题目的完整快照</strong>，题干 / 选项 / 答案 / 解析的 JSON 数组；主线才有入口）</td><td><code>learning\LearningStore.java</code></td><td><strong>敏感（完整题目内容，含答案与解析）</strong></td></tr>
+<tr><td>守护保活记录</td><td><code>ka_killCount</code> / <code>ka_lastKillAt</code>、<code>ka_heartbeatAt</code>、<code>ka_bootCount</code> / <code>ka_lastBootAt</code>、<code>ka_interruptCount</code> / <code>ka_lastInterruptAt</code> / <code>ka_lastInterruptMs</code>、<code>ka_attempts</code> / <code>ka_windowStartAt</code>、<code>ka_startFailures</code> / <code>ka_lastFailureAt</code> / <code>ka_lastReason</code>、<code>ka_releaseStarted</code> / <code>ka_releaseBoot</code>（临时放行的相对开始时刻与开机计数，重启后只恢复剩余时长）等</td><td><code>guard\KeepAlivePreferences.java</code></td><td>一般</td></tr>
+<tr><td>双机联动状态（<strong>主线</strong>，默认关闭、未开启时一条也不写）</td><td><code>ka_linkEnabled</code>、会话密钥 <code>ka_linkKey</code>、<code>ka_linkSeq</code>（防重放序号）、<code>ka_linkPairedAt</code>、<code>ka_linkPeer</code>（对端 nonce）、<code>ka_linkPort</code>（监听端口）、<code>ka_linkCmdCount</code> / <code>ka_linkLastCmd</code> / <code>ka_linkLastCmdAt</code>（指令历史：只记指令名与次数，不记题目内容）</td><td><code>guard\KeepAlivePreferences.java</code></td><td><strong>敏感（会话密钥、对端 nonce）</strong></td></tr>
+<tr><td><strong>一次性配对码（明文）</strong>（<strong>主线</strong>，仅配对窗打开期间存在）</td><td><code>ka_linkPairCode</code>（<strong>6 位配对码明文</strong>）、<code>ka_linkPairUntil</code>（到期时刻，生成时 +120 秒）、<code>ka_linkPairAttempts</code>（已试错次数，3 次用尽即关窗）。配对成功或「取消配对并关闭联动」时清空（<code>linkPaired()</code> / <code>linkUnpair()</code>）</td><td><code>guard\KeepAlivePreferences.java</code></td><td><strong>敏感（明文、一次性、120 秒有效）</strong></td></tr>
+<tr><td>临时放行记录</td><td><code>emergencyCount</code>、<code>lastEmergency</code>、<code>unknownGap</code></td><td><code>guard\GuardPreferences.java</code></td><td>一般</td></tr>
+</tbody></table>
+<p><strong>关于家长 PIN 的存储形式（请如实理解这一条）</strong>：家长 PIN 是<strong>6 位数字</strong>，应用<strong>不保存明文</strong>，只保存随机盐与 PBKDF2-HMAC-SHA256（120000 次迭代）的哈希值，校验用常量时间比较（<code>PinStore.java</code>）。要说明的是：由于 PIN 只有 6 位数字（10⁶ 种组合），<strong>能在本机读到 <code>pinSalt</code> + <code>pinHash</code> 的人可以离线穷举</strong>。连续输错 5 次会锁定 60 秒（<code>pinFails</code> / <code>pinBlockedUntil</code>），这能挡住当面反复试，但挡不住离线穷举。<strong>已 root 或已解锁 bootloader 的设备，本机数据隔离强度会明显下降。</strong></p>
+<p><strong>关于会话密钥（主线双机联动）</strong>：<code>ka_linkKey</code> 是配对成功后双方推导出的 HMAC 会话密钥，存在应用私有目录的 <code>local_guard_keepalive</code> 里，用于给每条联动指令签名。它不上传，家长点「取消配对并关闭联动」时会清空（<code>KeepAlivePreferences.linkUnpair()</code>）。</p>
+<p><strong>关于&quot;配对码是明文&quot;这件事（不淡化）</strong>：<code>ka_linkPairCode</code> 是<strong>以明文</strong>存在 <code>local_guard_keepalive</code> 里的一次性配对码（6 位数字），只在家长点「生成配对码」后的 <strong>120 秒</strong>窗口内有效；配对成功、试错 3 次用尽、或点「取消配对并关闭联动」都会把它清空（<code>KeepAlivePreferences.linkPaired()</code> / <code>linkUnpair()</code> / <code>linkPairAttempt()</code>）。它不能用来改家长密码，也不是长期凭据；但在<strong>那 120 秒窗口期内</strong>，能读到本机应用私有目录的人可以拿它完成配对。</p>
+<p><strong>关于&quot;保存失败会不会悄悄丢数据&quot;</strong>：两个包的出包源码<strong>都已含学习安全补丁</strong>（<code>patches\learning-safety-after-v16.patch</code>，由 <code>tools\apply_learning_safety.py</code> 应用，见第 1 节）。写盘时 <code>LearningStore</code> 把 <code>customBank</code> 与学习状态放进<strong>同一次 <code>commit()</code></strong> 并检查系统是否确认：<strong>未被确认或写盘失败会回滚内存并明确报错</strong>——「未能确认保存，请检查存储空间并重试。」（<code>LearningStore.java</code>）或「未能确认保存，请检查存储空间、重复题目和当前答题状态。」（<code>LearningScreens.java</code>）；自动进下一题改用 <code>advanceGeneration</code> 代次校验。也就是说：<strong>保存没被确认时家长会看到报错，而不是被当成已保存。</strong></p>
+<h2>5. 权限与用途，以及&quot;不授权会怎样&quot;</h2>
+<p>清单事实来源：<code>.build\merged-040\app\src\main\AndroidManifest.xml</code>（<strong>主线 v34，共 12 个 <code>uses-permission</code></strong>）与 <code>.build\promo-repo\app\src\main\AndroidManifest.xml</code>（<strong>推广版 v36，共 6 个</strong>）；推广版删哪些见 <code>A-后台保活\tools\build_promo.py</code> 的 <code>DROP_PERMISSIONS</code> / <code>DROP_FEATURES</code>。逐条依据与复核见 <code>A-后台保活\records\audit-20261215\permission-dataflow-review.md</code>。</p>
+<h3>5.1 两包共有（推广版 6 个权限，主线同样具备）</h3>
+<table><thead><tr><th>权限</th><th>用途（一句话）</th><th>不授权 / 被关掉会怎样</th><th>代码依据</th></tr></thead><tbody>
+<tr><td><code>SYSTEM_ALERT_WINDOW</code>（显示在其他应用上层）</td><td>时间到点后，把答题页 / 倒计时以悬浮窗形式显示在其他应用之上</td><td><strong>核心能力失效</strong>：计时还在走，但到点弹不出题。开启守护前会检查，未授权直接 Toast「请先开启悬浮窗权限」并拒绝开启；体检卡显示「✗ 悬浮窗权限：未开启，计时不会生效」</td><td><code>guard\GateService.java</code>（<code>TYPE_APPLICATION_OVERLAY</code>）、<code>guard\GuardCoordinator.java</code>（<code>canOverlay()</code> / <code>activate()</code>）、<code>guard\KeepAliveCard.java</code></td></tr>
+<tr><td><code>FOREGROUND_SERVICE</code> + <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>计时守护以前台服务常驻（否则系统会随时回收）；Android 14+ 用 <code>specialUse</code> 类型并附用途说明</td><td>没有单独的系统授权框；若系统拒绝启动服务，应用会 Toast「系统未允许启动后台服务，请重试」并把守护开关回滚为关闭</td><td>清单 <code>GateService</code> 的 <code>foregroundServiceType=&quot;specialUse&quot;</code> 与 <code>PROPERTY_SPECIAL_USE_FGS_SUBTYPE</code>、<code>GateService.start()</code> / <code>startForeground()</code>、<code>GuardCoordinator.activate()</code> 的 catch 分支</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code>（Android 13+）</td><td>显示计时状态通知，以及「守护被中断，点此恢复」的恢复提醒</td><td>计时继续跑，但家长看不到状态和恢复提醒；开启守护时会 Toast 提醒，体检卡显示「✗ 通知关闭或无法确认」，并提供「②b 打开本应用的通知设置」入口</td><td><code>guard\KeepAliveEngine.java</code>（<code>notifyParent()</code>、<code>notificationsAllowed()</code>）、<code>guard\GuardCoordinator.java</code>、<code>guard\KeepAliveCard.java</code></td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>开机（<code>BOOT_COMPLETED</code>）与覆盖升级（<code>MY_PACKAGE_REPLACED</code>）后尝试恢复守护服务。<strong>注意：恢复后并不会抑制出题</strong> —— 链路是 <code>BootReceiver</code> → <code>KeepAliveEngine.ensureAlive(REASON_BOOT)</code> → <code>GateService.onStartCommand → update()</code> → 到点即 <code>showQuiz()</code>，<strong>只要已到点且悬浮窗权限在，开机后可能直接出题</strong>；只有锁屏、通话 / 音频占用、临时放行中、家长会话进行中或无悬浮窗权限时才不弹（<code>GateService.canShowQuiz()</code>）。应用<strong>没有</strong>&quot;开机后禁止弹题&quot;的独立开关</td><td>不弹授权框（安装即授予）。若被系统 / 厂商禁用，开机后需要家长手动打开一次应用</td><td><code>guard\BootReceiver.java</code>、<code>guard\KeepAlivePreferences.recordBoot()</code>、<code>guard\GateService.java</code>（<code>update()</code> / <code>showQuiz()</code> / <code>canShowQuiz()</code>）、<code>guard\KeepAlivePolicy.java</code></td></tr>
+<tr><td><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td><td>引导家长把本应用加入电池优化白名单，减少被后台清理</td><td>应用照常可用，但更容易被系统清理；体检卡显示「✗ 电池优化：未加白名单，后台可能被限制」并给引导按钮</td><td><code>guard\OemHelper.java</code>（<code>ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>）、<code>guard\KeepAliveEngine.batteryUnrestricted()</code></td></tr>
+</tbody></table>
+<h3>5.2 只有主线有（推广版已随功能一起删除）</h3>
+<table><thead><tr><th>权限</th><th>用途（一句话）</th><th>不授权会怎样</th><th>代码依据</th></tr></thead><tbody>
+<tr><td><code>INTERNET</code></td><td>家长主动开启「家长端联动（双机）」后，在局域网内监听 TCP 端口并做 mDNS 广播，让同一 Wi-Fi 下的家长端 App 能连上来</td><td>不授权则双机联动不可用；其余功能（计时、弹题、答题、统计）<strong>完全不受影响</strong>。<strong>没有任何服务器地址、没有任何 HTTP 客户端</strong></td><td><code>guard\GuardLinkServer.java</code>（<code>ServerSocket</code>、<code>NsdManager.registerService</code>）</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td><strong>当前代码未使用该权限</strong>：清单里声明了，但全库<strong>没有任何 <code>ConnectivityManager</code> / <code>NetworkInfo</code> / <code>WifiManager</code> 调用</strong>。卡片上的&quot;本机可连局域网地址&quot;取自 <code>NetworkInterface.getNetworkInterfaces()</code>（<code>GuardLinkServer.localIpv4()</code>），不需要这个权限；拿不到地址时该函数返回空串，卡片显示&quot;局域网地址未就绪&quot;</td><td>不影响任何功能（该权限当前没有参与判断）；是否保留待评估，见下文&quot;已知边界&quot;与 <code>docs\22-权限用途说明.md</code> 第 5 节</td><td><code>guard\GuardLinkServer.localIpv4()</code>（枚举网卡）、<code>guard\KeepAliveCard.linkSection()</code>；核对报告 §1.2 D-06</td></tr>
+<tr><td><code>BLUETOOTH_CONNECT</code>（Android 12+）</td><td><strong>已声明，但代码从不申请也不做运行时校验</strong>：<code>openGattServer()</code> 理论上需要它（<code>GuardBleServer.java</code>），可是 41 个源文件里没有一处引用 <code>BLUETOOTH_CONNECT</code>，也没有 <code>requestPermissions()</code>；缺权限时该调用抛异常被吞掉，只在 logcat 留一行 <code>guard ble open failed</code>，界面显示&quot;本机不可用&quot;</td><td>蓝牙&quot;当面通道&quot;不可用，卡片显示「蓝牙当面通道：本机不可用（需要 LE 外设模式与蓝牙权限）」；局域网通道与其他功能不受影响。<strong>此条属上架前待处理项</strong>（要么补运行时申请/校验，要么从清单移除），见第 10 节与 <code>docs\22-权限用途说明.md</code> 第 5 节</td><td><code>guard\GuardBleServer.java</code>（<code>openGattServer()</code>）、核对报告 §1.2 D-10</td></tr>
+<tr><td><code>BLUETOOTH_ADVERTISE</code>（Android 12+）</td><td>让本机作为 BLE GATT 外设广播自定义服务 UUID，方便家长端发现（&quot;当面通道&quot;）。<strong>这是唯一在代码里被校验的蓝牙权限</strong>：<code>GuardBleServer.supported()</code> 里 <code>checkSelfPermission(BLUETOOTH_ADVERTISE)</code></td><td>同上一行（<code>supported()</code> 返回 false，不弹系统授权框，只在卡片上显示一行说明）</td><td><code>guard\GuardBleServer.java</code>（<code>startAdvertising()</code>、<code>supported()</code>）</td></tr>
+<tr><td><code>BLUETOOTH</code>、<code>BLUETOOTH_ADMIN</code>（仅 Android 11 及以下，清单里 <code>maxSdkVersion=&quot;30&quot;</code>）</td><td>旧系统上的蓝牙权限写法，供 BLE 外设模式在 Android 11 及以下使用。<strong>代码里没有经典蓝牙的发现 / 可见性调用</strong>（无 <code>startDiscovery</code> / <code>ACTION_REQUEST_DISCOVERABLE</code>），也没有针对这两条的运行时申请</td><td>同上；仅影响 Android 11 及以下机型的蓝牙通道</td><td>清单第 20–21 行、核对报告 §1.2 D-07 / D-08</td></tr>
+</tbody></table>
+<h3>5.3 不是权限、但会影响审核说明的两处声明</h3>
+<ul><li><code>&lt;queries&gt;</code> 里的 <code>TTS_SERVICE</code>：用于发现系统语音引擎，实现&quot;读一遍题目&quot;的朗读按钮（<code>learning\Speech.java</code>）。<strong>它不是权限，不弹授权框，不读取任何数据。</strong></li><li><code>&lt;uses-feature android:name=&quot;android.hardware.bluetooth_le&quot; android:required=&quot;false&quot;/&gt;</code>：<strong>主线</strong>才有，且标记为<strong>非必需</strong>——没有蓝牙的机器照样能装。推广版把这条特性也一起删了。</li><li>无障碍服务 <code>GuardAccessibilityService</code> 是组件声明而<strong>不是</strong> <code>uses-permission</code>，因此<strong>推广版虽然只有 6 个权限，仍然带这个可选服务</strong>，详见下一节。</li></ul>
+<h2>6. 可选的无障碍服务（强化模式）</h2>
+<p><strong>默认关闭。</strong> 只有家长在系统「无障碍」里手动开启才会生效（<code>guard\GuardAccessibilityService.java</code> 的 <code>enabled()</code> 读 <code>Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES</code> 判断）。</p>
+<p>开启后它只做两件事（<code>GuardAccessibilityService</code> 类注释与 <code>onAccessibilityEvent()</code>）：</p>
+<ol><li>答题轮次进行中，若其他应用或桌面变成前台窗口，就把答题页重新拉到前台（<code>GateService.bringQuizForward()</code>）；</li><li>系统在进程被杀后主动重新绑定无障碍服务时，借这次绑定把守护服务重新拉起来（<code>onServiceConnected()</code> → <code>KeepAliveEngine.ensureAlive(..., REASON_ACCESSIBILITY)</code>）。</li></ol>
+<p><strong>它明确不做的事</strong>（配置与代码双保险）：</p>
+<ul><li>不读取屏幕内容、不读取界面节点、不读取输入：<code>res\xml\guard_accessibility.xml</code> 里 <code>android:canRetrieveWindowContent=&quot;false&quot;</code>；</li><li>只监听窗口切换：<code>android:accessibilityEventTypes=&quot;typeWindowStateChanged&quot;</code>，并且 <code>onAccessibilityEvent()</code> 里再挡一道，非 <code>TYPE_WINDOW_STATE_CHANGED</code> 事件直接返回；事件里的包名只用于&quot;判断前台窗口不是自己&quot;，不收集、不上传、不落盘；</li><li>不代替用户点击、不执行手势、不抓取文字：<strong>代码里没有任何 <code>performAction</code> / <code>dispatchGesture</code> 调用</strong>；</li><li>不是无障碍工具（<code>android:isAccessibilityTool=&quot;false&quot;</code>），因此不完全适用无障碍工具类应用的豁免说明；</li><li>有节流：两次拉回至少间隔 1500 ms（<code>lastPull</code>），避免和系统互抢。</li></ul>
+<p><strong>随时可关闭，关闭后只失去强化模式能力。</strong> 关掉之后：计时、到点弹题、答题、统计、家长设置<strong>全部照常</strong>，只是&quot;答题期间切走不会被立刻拉回&quot;、&quot;被系统清理后恢复的顽强程度回到没有无障碍时的水平&quot;。</p>
+<p><strong>在系统里关掉它</strong>：系统「设置 → 无障碍（或&quot;辅助功能&quot;）→ 已下载的服务 / 已安装的服务 → 找到『学一会儿 · 强化模式』→ 关闭」。应用内也给了直达入口（体检卡第 ③ 项会跳到 <code>Settings.ACTION_ACCESSIBILITY_SETTINGS</code>）。</p>
+<p>我们会核查：<strong>关闭后系统不再向本应用投递任何无障碍事件</strong>（由系统保证；本项目记录见 <code>docs\09-强化模式-无障碍.md</code>）。</p>
+<h2>7. 局域网 / 蓝牙的双机联动（仅主线）</h2>
+<p>这一节只对<strong>主线包</strong>有效。推广版<strong>没有这两项功能，也没有联网和蓝牙权限</strong>。</p>
+<ul><li><strong>默认关闭</strong>。未开启时：不监听端口、不广播 mDNS、不开放 GATT 服务（<code>GuardLinkServer.start()</code> 与 <code>GuardBleServer.start()</code> 开头都会检查 <code>linkEnabled()</code>，默认 <code>false</code>）。</li><li><strong>家长主动配对</strong>：家长在卡片里点「② 生成配对码」，屏幕上出现 6 位配对码。</li><li>配对码 <strong>120 秒内有效</strong>（<code>GuardLinkProtocol.PAIR_WINDOW_SECONDS = 120</code>）；</li><li><strong>最多试错 3 次</strong>（<code>MAX_PAIR_ATTEMPTS = 3</code>），用尽即关窗，需重新生成（<code>KeepAlivePreferences.linkPairAttempt()</code>）。</li><li><strong>帧带 HMAC-SHA256 签名</strong>：帧格式 <code>SG1 type seq ts payload hmac</code>，<code>hmac</code> 覆盖前 5 段，用会话密钥计算，比较用常量时间（<code>GuardLinkProtocol.frame()</code> / <code>parse()</code> / <code>verify()</code>）。序号单调递增 + 时间窗 120 秒（<code>MAX_SKEW_SECONDS</code>）用于防重放（<code>ka_linkSeq</code> 以 <code>commit()</code> 落盘，避免崩溃丢更新导致旧序号被重放）。</li><li><strong>指令白名单</strong>：只有 4 条 —— <code>add_minutes</code>（加时，参数限 1–240 分钟）、<code>lock_now</code>（立即开始下一轮）、<code>status</code>（查状态）、<code>pause</code>（暂停，单向，执行后同时关闭链路）。白名单外一律拒绝（<code>GuardLinkProtocol.allowedCommand()</code>）；<strong>没有&quot;远程卸载&quot;、&quot;远程改家长密码&quot;、&quot;远程读内容&quot;这类能力</strong>。</li><li><strong>只在局域网 / 近距离内点对点传输，不上传任何服务器</strong>：局域网通道是同一 Wi-Fi 下的 TCP（默认端口 47001，被占用时退回随机端口并在卡片上显示实际端口）；蓝牙通道是本机当 GATT 外设，家长手机贴近（约 10 米内）。两条通道都不经过任何云端、不需要路由器做端口映射。</li><li><strong>要如实说明的两点局限</strong>（见 <code>docs\16</code> 第 6 节的结论，这里不美化）：</li></ul>
+<ol><li><strong>签名 ≠ 加密</strong>：帧有 HMAC-SHA256 完整性保护，但<strong>消息内容本身未加密</strong>。同一局域网内能抓包的人理论上能看到&quot;加时 30 分钟&quot;这类明文指令；但改不了（改了就过不了签名），也伪造不了（没有会话密钥）。</li><li><strong>6 位配对码强度有限</strong>：靠&quot;120 秒窗口 + 3 次试错 + 只能在同一网段 / 近距离&quot;三重限制兜底。若家长在不信任的公共 Wi-Fi 上开启联动，风险高于家里网络。</li></ol>
+<ul><li><strong>怎么关掉</strong>：卡片第 ③ 项「取消配对并关闭联动」——立刻清空 <code>ka_linkKey</code>、把 <code>ka_linkEnabled</code> 置 false、关闭监听端口（<code>ServerSocket.close()</code>）、注销 mDNS 广播、停止 BLE 广播并关闭 GATT 服务。</li><li><strong>本次对外分发的范围</strong>：只分发「推广版」（无 <code>INTERNET</code> / 蓝牙权限，6 个权限，versionCode <strong>32</strong>，release 签名）。<strong>主线包（含双机联动）与家长端 App（包名 <code>cn.local.studygate.parent</code>）暂不对外分发</strong>；将来若发布，需在此补充家长端 App 的隐私说明指向。</li></ul>
+<h2>8. 儿童个人信息</h2>
+<p>按中国《个人信息保护法》与《儿童个人信息网络保护规定》的口径写清下面这些：</p>
+<ol><li><strong>本应用由家长在自己的手机上使用并设置</strong>，儿童不注册、不登录、不填任何身份信息；应用里<strong>不存在</strong>姓名、性别、出生日期、学校、班级、手机号、头像、照片等字段（可复核：<code>LearningStore</code> / <code>PinStore</code> / <code>KeepAlivePreferences</code> 的完整键名清单见第 4 节）。</li><li>本应用保存的学习数据（答题对错、掌握度、每日统计）会<strong>间接反映某个孩子的学习情况</strong>。若使用者是 <strong>14 岁以下儿童</strong>，按上述规定，处理其个人信息<strong>应当取得监护人的同意</strong>。</li><li>因此我们把&quot;谁在操作&quot;设得很清楚：<strong>所有设置动作都在家长密码之后</strong>（<code>GuardCoordinator.authenticate()</code>），答错补题、年级册次、每轮题数这些只有家长能改；孩子那一侧只能答题、看提示、换一题。</li><li><strong>我们不做的事</strong>：不做用户画像、不做广告归因、不做跨应用追踪、不把学习数据用于任何与学习无关的目的、不与任何第三方共享（因为没有第三方，也没有联网的推广版）。</li><li><strong>待补的三件事</strong>（这些是上架前必须坐实的，现在<strong>不能</strong>声称已经做到）：</li></ol>
+<ul><li><strong>监护人同意机制（现状；上架前需产品决定）</strong>：当前版本<strong>没有</strong>独立的「我已阅读隐私政策并作为监护人同意」确认页，只有首次使用的两步引导与家长密码设置（这两步本身由家长操作完成）。是否需要新增显式同意页 + 同意记录，属上线前的工作项；本文如实记录当前实现。</li><li><strong>监护人联系与行使权利的通道</strong>：见第 11 节处理者信息（mapoi2h · 2638344030@qq.com · 地址：以邮箱联系为主 · 响应时限 15 个工作日）</li><li><strong>删除与撤回的路径与受理时限</strong>：删除路径见第 9 节（卸载 / 系统「清除数据」）；撤回路径见第 11 节；受理时限15 个工作日</li></ul>
+<h2>9. 数据留存与删除</h2>
+<p><strong>留存</strong>：本机保存，无期限上限由家长决定。应用不做自动过期清理，只有几处<strong>上限裁剪</strong>：最近答题记录最多 30 条（<code>history</code>）、最近做过的题最多 10 条（<code>recent</code>）、错题快照随错题池保留。</p>
+<p><strong>能自己删的部分（核实过，确实有入口）</strong>：</p>
+<table><thead><tr><th>想删的内容</th><th>应用内入口</th><th>代码依据</th></tr></thead><tbody>
+<tr><td>家长自己录 / 导入的题目（逐题）</td><td>家长设置 →「我的题目 · 家长录题」→ 某道题 →「删除这道题」（内置题删不掉）</td><td><code>learning\LearningScreens.java</code>、<code>LearningStore.removeCustomQuestion()</code></td></tr>
+<tr><td>关闭&quot;答错补题&quot;</td><td>更多设置里取消勾选「答错补题，之后安排复习」，提示写明&quot;关闭会清空所有待复习记录&quot;</td><td><code>LearningScreens.moreSettings()</code>、<code>LearningStore.applySettings()</code>（<code>!add</code> 时 <code>plan.reviews.clear()</code>）</td></tr>
+<tr><td>关闭双机联动（<strong>主线</strong>）</td><td>体检卡 →「③ 取消配对并关闭联动」，清空会话密钥与配对状态</td><td><code>KeepAliveCard.linkSection()</code>、<code>KeepAlivePreferences.linkUnpair()</code></td></tr>
+<tr><td>暂停守护</td><td>家长设置 →「暂停守护（保留题目和进度）」</td><td><code>GuardCoordinator.controlCard()</code></td></tr>
+<tr><td>家长 PIN</td><td><strong>应用内没有&quot;修改 / 重置家长密码&quot;的入口</strong>（首次引导文案明写&quot;离线版没有找回，请记牢&quot;）</td><td><code>LearningScreens.guidePin()</code>、<code>GuardCoordinator.authenticate()</code></td></tr>
+</tbody></table>
+<p><strong>整机（全部本地数据）怎么删</strong>：</p>
+<ul><li><strong>卸载应用即全部清除</strong>：数据只在应用私有目录的两个 prefs 文件里，<code>android:allowBackup=&quot;false&quot;</code> 意味着卸载后不会从系统备份里被还原。</li><li>系统层面也可以在「设置 → 应用 → 学一会儿 → 存储 → 清除数据」里一次清空（这是系统能力，不是应用内入口）。</li></ul>
+<p><strong>目前缺的入口，必须如实标出来</strong>：</p>
+<ul><li><strong>应用内「一键清空全部本地数据」的入口：当前版本没有</strong>（核实结论）。家长清空数据的方式是：系统设置 → 应用 → 学一会儿 → 存储 → 清除数据，或直接卸载。若要支持应用内自助清空（学习统计 / 错题 / 保活记录 / 家长密码），需新增入口并再次验证家长密码——已列为上线前工作项。</li><li><strong>撤回同意 / 注销请求的人工受理</strong>：2638344030@qq.com，收到请求后 15 个工作日 内处理。由于数据全部在本机，撤回与注销的实质结果等同于「清空本机数据」。</li><li><strong>内置题库的来源与授权</strong>：内置题在 <code>app\src\main\assets\questions.json</code>（截至 2026-12-15 出包共 5865 道），其中约 <strong>2080 道</strong>来自团队收到的「家长提供的练习卷」（每题 <code>source</code> 字段有来源标注），其余为团队原创；自定义题由家长在本机导入。<strong>导入题的授权材料需在上架 / 分发材料里单独说明——属发布阻断项</strong>（另见 <code>docs\22-权限用途说明.md</code> 第 5 节第 5 项）。</li></ul>
+<h2>10. 数据安全，以及我们已知的边界</h2>
+<p><strong>已经做到的</strong>：</p>
+<ul><li>数据只在本机应用私有目录（<code>MODE_PRIVATE</code>），不参与系统备份（<code>allowBackup=&quot;false&quot;</code>），应用也未声明任何 <code>usesCleartextTraffic=&quot;true&quot;</code>（清单里反而是显式 <code>android:usesCleartextTraffic=&quot;false&quot;</code>）。</li><li>家长 PIN 不存明文：随机 16 字节盐 + PBKDF2WithHmacSHA256、120000 次迭代、256 位输出，校验用常量时间比较；连续错 5 次锁定 60 秒（<code>PinStore.java</code>）。</li><li>家长会话很短：应用退到后台即结束家长会话（<code>GuardCoordinator.onHostPause()</code> → <code>ParentSession.end()</code>），回到应用要重新输密码。</li><li>联动指令带 HMAC-SHA256 签名与序号防重放，配对窗 120 秒、3 次试错，指令白名单只有 4 条。</li><li>无障碍服务不读屏幕内容（<code>canRetrieveWindowContent=&quot;false&quot;</code>），不做手势代点。</li><li><strong>学习数据保存不会被静默丢弃</strong>：v34 / v36 两个包的出包源码都已含学习安全补丁，<code>customBank</code> 与学习状态同一次 <code>commit()</code> 提交并检查确认；<strong>未确认或失败会回滚内存并明确报错</strong>（见第 4 节）。</li><li>没有云端传输，也就没有&quot;上传途中泄露&quot;这一类风险。</li></ul>
+<p><strong>已知的边界（不写&quot;绝对安全&quot;，也不藏）</strong>：</p>
+<ol><li><strong>两个包都是调试签名、尚未发布</strong>（<code>artifacts\*.json</code> 的 <code>signature: Android Debug</code>）。调试签名的私钥不具备发布级保护，<strong>正式上架前必须换成发布签名</strong>，隐私与安全承诺也只能从正式签名版本开始算。</li><li><strong>家长 PIN 只有 6 位数字</strong>：本机哈希虽不可逆，但<strong>可被离线穷举</strong>。真正的安全边界是&quot;手机本身不落到孩子手里&quot;以及设备锁屏。</li><li><strong>未做任何第三方安全认证 / 渗透测试报告</strong>：本项目做过内部自查与自动化测试（见 <code>docs\15</code>、<code>docs\17</code>、<code>docs\20</code> 的记录），但<strong>没有</strong>第三方认证、没有等保、没有应用商店之外的合规审计结论。第三方检测需要哪些材料、路径怎么走，见 <code>docs\19-第三方检测与合规路径.md</code>（该文档明确：当前只有内部评测，没有可核验的第三方证书）。</li><li><strong>本机数据依赖设备自身的安全性</strong>：已 root、已解锁 bootloader、或装有可读应用私有目录工具的设备，本应用的数据隔离会失效。应用不做反 root 检测。</li><li><strong>局域网联动内容是明文（有签名、无加密）</strong>，见第 7 节。</li><li><strong>系统层面的硬边界</strong>：用户在系统里&quot;强行停止&quot;本应用、厂商一键清理、系统隐藏悬浮窗，应用<strong>无法阻止</strong>，此时守护会中断（记录在 <code>ka_interruptCount</code>，卡片上会显示中断次数与上次中断时长）。</li><li><strong>本应用不做恶意行为防护</strong>，也不承诺&quot;孩子无法绕过&quot;：它是一个自律工具，不是强制管控产品。</li><li><strong>一次性配对码是明文落盘的</strong>（主线双机联动）：<code>ka_linkPairCode</code> 以明文存在 <code>local_guard_keepalive</code>，<strong>一次性、120 秒有效</strong>，配对成功 / 试错 3 次用尽 / 取消配对即清空。它既不是长期凭据、也不能用来改家长密码，但在这 120 秒内客观上降低了&quot;本机私有目录被读取&quot;时的门槛（见第 4 节）。</li><li><strong>开机后可能直接出题</strong>：开机 / 覆盖升级恢复守护时没有&quot;抑制出题&quot;的分支，只要已到点且悬浮窗权限在，恢复后就会照常弹题（见第 5.1 节 <code>RECEIVE_BOOT_COMPLETED</code>）。请家长知情后决定是否保留开机自恢复。</li><li><strong>两条权限目前&quot;声明了但没用起来&quot;</strong>（主线）：<code>ACCESS_NETWORK_STATE</code> 在代码里没有任何调用点（本机地址来自 <code>NetworkInterface</code>）；<code>BLUETOOTH_CONNECT</code> 已声明但代码从不申请也不做运行时校验（只有 <code>BLUETOOTH_ADVERTISE</code> 被校验）。这两条已列为<strong>上架前待处理项</strong>——补代码或从清单移除，届时第 5 节与第 13 节对照表要同步更新。</li><li>第三方组件的安全公告跟踪：<strong>无第三方依赖</strong>（无广告 SDK、无统计 SDK、无第三方库、无 WebView、无网络客户端），因此只需跟踪 Android 平台安全公告。</li></ol>
+<h3>10.1 日志（现状与建议，不夸大成&quot;完全无日志&quot;）</h3>
+<p><strong>现状（可复核）</strong>：</p>
+<ul><li>全应用只有 <strong>6 个类</strong>打日志，统一 tag <code>StudyGateGuard</code>：<code>GateService</code>、<code>GuardAccessibilityService</code>、<code>GuardBleServer</code>、<code>GuardLinkController</code>、<code>GuardLinkServer</code>、<code>KeepAliveEngine</code>；没有 <code>System.out</code> / <code>System.err</code> / <code>printStackTrace</code>。</li><li><strong>日志里不含</strong>：家长 PIN、会话密钥 <code>ka_linkKey</code>、配对码 <code>ka_linkPairCode</code>、对端 nonce、题目 / 答案 / 解析内容。对全部 <code>Log.*</code> 语句按 <code>pin|key|code|nonce|secret|answer|question|token</code> 复核，只剩两处 <code>errorCode</code> 变量名的误报；已留档的现场 logcat（<code>StudyGateGuard</code> 共 47 行）同结论。</li><li><strong>但日志里确实会写两类非必要信息</strong>（要如实告知，也是上架前要处理的）：</li></ul>
+<ol><li>本机局域网 <code>IP:端口</code>：<code>guard link listening on &lt;IP&gt;:&lt;端口&gt;</code>（<code>GuardLinkServer.java</code>）；</li><li>mDNS 服务名里含机型信息（<code>Build.MODEL</code> 的哈希十六进制，可用以反推机型）：<code>guard link advertised as StudyGate-&lt;hash&gt;</code>（<code>GuardLinkServer.java</code>）。</li></ol>
+<p>这两条已经在留档记录里出现过（<code>records\20261209-184846\logcat.txt</code>，如 <code>guard link listening on 10.0.2.15:47001</code>、<code>guard link advertised as StudyGate-6a672e38</code>）。</p>
+<ul><li>另外，个别异常会把 <code>toString()</code> 拼进日志（<code>GuardLinkController</code>、<code>GuardBleServer</code>、<code>GuardLinkServer</code>），当前这些异常不携带帧内容；<code>LearningScreens</code> 里还有两处把异常 <code>getMessage()</code> 拼进屏幕 Toast（上屏，不是日志）。</li></ul>
+<p><strong>我们的建议（上架前处理）</strong>：</p>
+<ul><li><strong>对外分发的 logcat / 截图必须先脱敏</strong>：把 <code>guard link listening on …</code> 与 <code>guard link advertised as …</code> 两行删掉或打码；<code>.build\link-state.json</code>（PC 参考客户端状态文件，含会话密钥）不得连同报告分发。</li><li>代码层面建议后续把上述两条日志降级或打码（IP 端口只记&quot;已监听&quot;、mDNS 名去掉机型哈希），并让异常只记类型不记 <code>toString()</code>；异常 <code>getMessage()</code> 不上屏。</li><li>我们不写&quot;应用完全没有日志&quot;：上面就是完整现状。这两条日志出现的时机都限于<strong>主线</strong>且家长手动开启双机联动之后（未开启联动时不监听、不广播，也就不会写这两行）。</li></ul>
+<h2>11. 你的权利</h2>
+<p>作为家长（个人信息的处理者对面那一方），你可以：</p>
+<ul><li><strong>查阅 / 复制</strong>：第 4 节已经把本机保存的<strong>全部字段列全</strong>；应用内的「学习情况 · 周报 / 错题」页也会展示其中一部分（<code>LearningScreens.report()</code>）。</li><li><strong>更正</strong>：家长设置里可改年级、册次、学科、间隔、每轮题数、每日目标；题目内容可自行删改（主线）。</li><li><strong>删除</strong>：见第 9 节。整机清空可用「卸载」或系统「清除数据」；<strong>应用内一键清空入口：当前版本没有</strong>（见第 9 节）。</li><li><strong>撤回同意</strong>：关闭守护、关闭双机联动、在系统里撤销悬浮窗 / 通知 / 无障碍授权，都能立刻生效；正式撤回同意的书面受理渠道 = 第 11 节的处理者联系邮箱。</li><li><strong>投诉 / 举报</strong>：可联系2638344030@qq.com，我们承诺在15 个工作日内响应。也可以向所在地网信、市场监管部门反映。</li></ul>
+<p><strong>联系方式</strong>：</p>
+<ul><li>处理者名称：mapoi2h</li><li>邮箱：2638344030@qq.com</li><li>地址：以邮箱联系为主</li><li>响应时限：15 个工作日</li></ul>
+<h2>12. 变更与通知方式</h2>
+<ul><li>本文每次修订都会更新开头的&quot;本文版本&quot;与&quot;拟生效日期&quot;，并在&quot;修订记录&quot;追加一行。</li><li><strong>推广版无联网权限</strong>，因此不会在应用内弹更新提示；重要变化通过应用商店的版本更新说明或分发页【待发布：部署后回填隐私政策页地址】告知。</li></ul>
+<p>| 2026-12-16 | v0.1 | 初稿：按代码与清单反向核对写成；技术类待填已按 release v32（推广版 6 权限，aapt2 实测）填好；主体信息与公开链接待补 |</p>
+<hr>
+<h2>13. 附：推广版 v36 与主线 v34 对照表</h2>
+<table><thead><tr><th>项目</th><th>推广版 v36</th><th>主线 v34</th><th>依据</th></tr></thead><tbody>
+<tr><td>申请的权限总数</td><td><strong>6</strong></td><td><strong>12</strong></td><td><code>build_promo.py</code> 的 <code>DROP_PERMISSIONS</code></td></tr>
+<tr><td><code>SYSTEM_ALERT_WINDOW</code></td><td>✔</td><td>✔</td><td>清单第 11 行</td></tr>
+<tr><td><code>FOREGROUND_SERVICE</code></td><td>✔</td><td>✔</td><td>清单第 12 行</td></tr>
+<tr><td><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td><td>✔</td><td>✔</td><td>清单第 13 行</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>✔</td><td>✔</td><td>清单第 14 行</td></tr>
+<tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>✔</td><td>✔</td><td>清单第 15 行</td></tr>
+<tr><td><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code></td><td>✔</td><td>✔</td><td>清单第 22 行</td></tr>
+<tr><td><code>INTERNET</code></td><td>✘ 已删</td><td>✔</td><td>清单第 16 行</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>✘ 已删</td><td>✔</td><td>清单第 17 行</td></tr>
+<tr><td><code>BLUETOOTH_CONNECT</code></td><td>✘ 已删</td><td>✔</td><td>清单第 18 行</td></tr>
+<tr><td><code>BLUETOOTH_ADVERTISE</code></td><td>✘ 已删</td><td>✔</td><td>清单第 19 行</td></tr>
+<tr><td><code>BLUETOOTH</code>（≤ Android 11）</td><td>✘ 已删</td><td>✔</td><td>清单第 20 行</td></tr>
+<tr><td><code>BLUETOOTH_ADMIN</code>（≤ Android 11）</td><td>✘ 已删</td><td>✔</td><td>清单第 21 行</td></tr>
+<tr><td><code>&lt;uses-feature bluetooth_le required=false&gt;</code></td><td>✘ 已删</td><td>✔</td><td><code>DROP_FEATURES</code></td></tr>
+<tr><td><code>&lt;queries&gt;</code> 系统语音（TTS）声明</td><td>✔</td><td>✔</td><td>清单第 6–10 行（非权限）</td></tr>
+<tr><td>无障碍服务「学一会儿 · 强化模式」（默认关闭、可选）</td><td>✔ 保留</td><td>✔</td><td>清单第 49–55 行（非 uses-permission）</td></tr>
+<tr><td>到点弹题 / 答题 / 错题复习 / 学习统计 / 家长设置 / 保活体检</td><td>✔</td><td>✔</td><td><code>LearningScreens.java</code>、<code>KeepAliveCard.java</code></td></tr>
+<tr><td>家长录题（自定义题目、导入、删除）</td><td>✘ 入口不渲染</td><td>✔</td><td><code>PROMO_EDITS</code> 第 2 条</td></tr>
+<tr><td>家长端联动（双机：局域网 + 蓝牙）</td><td>✘ 区块不渲染</td><td>✔</td><td><code>PROMO_EDITS</code> 第 1 条</td></tr>
+<tr><td>本地存储文件</td><td><code>local_guard</code>、<code>local_guard_keepalive</code>（<code>ka_link*</code> 键不会写入）</td><td>同左，另含 <code>ka_link*</code></td><td><code>KeepAlivePreferences.java</code></td></tr>
+<tr><td>是否有任何服务器 / 云端</td><td><strong>没有</strong></td><td><strong>没有</strong></td><td>无 HTTP 客户端、无账号体系（<code>docs\16</code> 第 5 节）</td></tr>
+<tr><td>学习安全补丁（保存未确认即报错、失败回滚）</td><td>✔ 已含</td><td>✔ 已含</td><td><code>tools\apply_learning_safety.py</code> 打在合并副本上；dex 内可搜到补丁文案</td></tr>
+<tr><td>版本现状</td><td>versionCode <strong>35</strong>（debug，内部）；<strong>对外分发为 release v32</strong>（6 权限，aapt2 实测，见第 1 节）</td><td>versionCode <strong>34</strong>（debug，内部，不对外）</td><td><code>artifacts\promo-build-info.json</code> / <code>artifacts\build-info.json</code> / <code>上线与分发\01-签名\out\build-info.json</code></td></tr>
+<tr><td>签名</td><td>内部包为调试签名；<strong>对外分发版为 release 证书 <code>CN=StudyGate</code></strong>（SHA-256 <code>682483c9…0ca975</code>）</td><td>调试签名，不对外</td><td><code>artifacts\*.json</code> 的 <code>signature: Android Debug</code>；release 包见 <code>上线与分发\01-签名\签名指纹.txt</code></td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>✘ 已删</td><td>声明了但<strong>代码中无调用点</strong></td><td>无 <code>ConnectivityManager</code>；本机 IP 取自 <code>NetworkInterface</code>（核对报告 D-06）</td></tr>
+<tr><td><code>BLUETOOTH_CONNECT</code></td><td>✘ 已删</td><td>声明了但<strong>从不申请、不校验</strong>（仅 <code>BLUETOOTH_ADVERTISE</code> 被校验）</td><td>核对报告 D-10</td></tr>
+<tr><td>开机 / 升级恢复后的出题行为</td><td>同主线（两包行为一致）</td><td><strong>到点且悬浮窗权限在就会出题</strong>，无&quot;开机不弹题&quot;开关</td><td>核对报告 D-15</td></tr>
+<tr><td>日志（仅 6 个类、tag <code>StudyGateGuard</code>）</td><td>同主线</td><td>同主线；联动开启后会写本机 <code>IP:端口</code> 与含机型哈希的 mDNS 名</td><td>第 10.1 节、核对报告 §3.1</td></tr>
+</tbody></table>
+<blockquote>备注：两包功能差异由 <code>docs\18-推广版差异与恢复.md</code> 记录；权限逐条说明的<strong>送检 / 审核答复版</strong>见 <code>docs\22-权限用途说明.md</code>；技术面清单（导出组件、存储文件、对外攻击面、扫描范围）见 <code>docs\16-权限与数据流清单.md</code>；上线前风险与推广结论见 <code>docs\20-上线前风险评估与推广结论.md</code>；第三方检测路径见 <code>docs\19-第三方检测与合规路径.md</code>。如几份文档出现不一致，以<strong>代码与编译所用的显式清单</strong>为准。<br>本表的逐条事实来源：<code>A-后台保活\records\audit-20261215\permission-dataflow-review.md</code>（2026-12-15 只读核对报告）。</blockquote>
+  </article>
+  <footer>学一会儿 · 完全离线 · 无账号 · 无广告</footer>
+</main>
+</body>
+</html>

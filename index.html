@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>学一会儿 · 下载与安全信息</title>
+<style>
+  :root { --ink:#17342b; --muted:#5f6f68; --green:#1b7f4b; --bg:#f5f7f4; --card:#fff; }
+  * { box-sizing: border-box; -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:24px 18px 48px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:18px; }
+  .icon { width:64px; height:64px; border-radius:16px; background:var(--green); color:#fff;
+          display:flex; align-items:center; justify-content:center; font-size:28px; font-weight:700; }
+  h1 { font-size:24px; margin:0; }
+  .sub { color:var(--muted); font-size:14px; margin-top:4px; }
+  .card { background:var(--card); border-radius:18px; padding:18px; margin:14px 0; }
+  h2 { font-size:18px; margin:0 0 10px; }
+  .btn { display:block; text-align:center; padding:16px; border-radius:14px; background:var(--green);
+         color:#fff; font-weight:700; text-decoration:none; margin:10px 0; }
+  .btn.ghost { background:#e8f1ea; color:var(--ink); }
+  code, .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:12.5px;
+                word-break:break-all; }
+  .kv { display:grid; grid-template-columns:96px 1fr; gap:6px 10px; font-size:13.5px; }
+  .kv dt { color:var(--muted); }
+  .kv dd { margin:0; }
+  .badge { display:inline-block; background:#e8f1ea; color:var(--green); border-radius:8px;
+           padding:2px 8px; font-size:12.5px; font-weight:700; margin-right:6px; }
+  .shot { width:100%; border-radius:12px; border:1px solid #e3e9e5; margin:8px 0; display:block; }
+  ol, ul { padding-left:1.25em; }
+  .note { color:var(--muted); font-size:13px; }
+  .warn { background:#fff8e6; border-radius:12px; padding:12px 14px; font-size:14px; }
+  footer { color:var(--muted); font-size:12.5px; text-align:center; margin-top:24px; }
+</style>
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="icon">学</div>
+    <div>
+      <h1>学一会儿</h1>
+      <div class="sub">本地学习计时与答题守护 · 完全离线 · 无账号 · 无广告</div>
+    </div>
+  </header>
+
+  <!-- ============ 下载 ============ -->
+  <section class="card">
+    <h2>下载安装</h2>
+    <a class="btn" href="StudyGate-0.4.0-release.apk" download>下载 APK（正式签名版）</a>
+    <div class="mono" style="color:#5f6f68">StudyGate-0.4.0-release.apk · 385704 字节 · SHA-256 见下方</div>
+    <p class="note">装完打开，按两步引导设好年级与家长密码即可。家长密码离线保存、<b>没有找回</b>，请记牢。</p>
+  </section>
+
+  <!-- ============ 为什么被拦 ============ -->
+  <section class="card">
+    <h2>安装时会看到两个提示，怎么处理</h2>
+    <div class="warn">
+      这个应用是直接下载安装的（没有上架应用商店），所以手机会提示"未验证/未备案"。
+      这不是应用本身有问题，而是国产手机的安装管控；按下面两步就能装上。
+    </div>
+    <ol>
+      <li><b>「未查询到此应用的 ICP 备案信息」</b>：点 <b>继续安装</b>。</li>
+      <li><b>「未验证应用提醒 / 开发者未验证」</b>：点 <b>仍然安装</b>；
+          若页面提示"增强防护"，点右上角 <b>⋮ → 单次安装授权</b> 后再安装。</li>
+      <li>首次打开后按系统提示给 <b>「显示在其他应用上层」</b> 权限（到点弹题必须要它）。</li>
+    </ol>
+  </section>
+
+  <!-- ============ 安全信息 ============ -->
+  <section class="card">
+    <h2>安全与完整性信息（可自行核对）</h2>
+    <dl class="kv">
+      <dt>包名</dt><dd class="mono">cn.local.studygate</dd>
+      <dt>版本</dt><dd class="mono">0.4.0（versionCode 32）</dd>
+      <dt>APK SHA-256</dt><dd class="mono">81f53e3a0083686ae1d5c449ae32c975b6a3e15b28e8f057bf4a6c94c3ffabcd</dd>
+      <dt>签名证书 SHA-256</dt><dd class="mono">68:24:83:C9:A6:0B:19:0E:23:94:79:9B:AC:E7:F7:71:AA:69:3A:19:D8:9B:E3:AE:3F:C5:B8:04:04:0C:A9:75</dd>
+    </dl>
+    <p class="note" style="margin-top:10px">
+      核对方法：<code>apksigner verify --print-certs 学一会儿.apk</code>，应与上面的签名指纹一致。
+    </p>
+  </section>
+
+  <!-- ============ 杀毒扫描 ============ -->
+  <section class="card">
+    <h2>多引擎查毒结果</h2>
+    <p><span class="badge">VirusTotal</span><b>0 / 63 个引擎报毒</b>（No security vendors flagged this file as malicious）· <a href="https://www.virustotal.com/gui/file/81f53e3a0083686ae1d5c449ae32c975b6a3e15b28e8f057bf4a6c94c3ffabcd" target="_blank" rel="noopener">查看本次扫描</a></p>
+    <img class="shot" src="01-virustotal.png" alt="VirusTotal 扫描结果">
+    <!-- 腾讯 / 360 是可选加分项：跑完把下面 4 行取消注释、把截图放进本目录即可
+    <p><span class="badge">腾讯</span>FILL 检测结果</p>
+    <img class="shot" src="02-tencent.png" alt="腾讯安全检测结果">
+    <p><span class="badge">360</span>FILL 检测结果</p>
+    <img class="shot" src="03-360.png" alt="360 安全检测结果">
+    -->
+    <p><span class="badge">签名核对</span>下面是用 <code>apksigner verify --print-certs</code> 在出包机上跑出来的输出：</p>
+    <img class="shot" src="04-apksigner.png" alt="签名指纹核对输出">
+    <p class="note">截图时间 2026-12-16（APK 为 release 签名版，versionCode 32）。每次发新版都会重新检测并更新本页。</p>
+  </section>
+
+  <!-- ============ 权限 ============ -->
+  <section class="card">
+    <h2>它要什么权限、要干什么</h2>
+    <ul>
+      <li><b>显示在其他应用上层</b>：到点在任意应用之上弹出答题页（核心功能）</li>
+      <li><b>通知</b>：显示"还有多久弹题"的常驻状态</li>
+      <li><b>电池优化白名单</b>：避免计时的后台服务被系统回收</li>
+      <li><b>开机启动</b>：开机后恢复计时</li>
+      <li><b>无障碍（可选，默认关闭）</b>：答题期间切走会被拉回；<b>不读取屏幕内容</b>，可随时撤销</li>
+      <li><b>局域网 / 蓝牙（可选，默认关闭）</b>：家长端 App 远程看状态、加时</li>
+    </ul>
+    <p class="note">权限逐条说明见 <a href="permissions.html">权限用途说明</a>；
+      <b>本应用不申请</b>定位、通讯录、短信、相机、麦克风、存储读写等权限。</p>
+  </section>
+
+  <!-- ============ 隐私 ============ -->
+  <section class="card">
+    <h2>隐私</h2>
+    <ul>
+      <li>没有账号、没有服务器、没有任何上传；</li>
+      <li>学习记录、家长密码（加盐哈希存储）、自定义题库全部只存在本机；</li>
+      <li>无广告 SDK、无统计 SDK、无第三方 SDK；</li>
+      <li>详情见 <a href="privacy.html">隐私政策</a>。</li>
+    </ul>
+  </section>
+
+  <footer>
+    学习计时守护 · 完全离线 · 联系方式 <span class="mono">2638344030@qq.com</span><br>
+    本页给出的 SHA-256 与检测截图均可自行核对；如与下载文件不符请勿安装。
+  </footer>
+
+</main>
+</body>
+</html>
